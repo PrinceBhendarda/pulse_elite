@@ -1,0 +1,6 @@
+.pulse_runtime/
+pulse-data/
+data/
+__pycache__/
+*.pyc
+.env
